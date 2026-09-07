@@ -1,0 +1,28 @@
+# Ambientes virtuais
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Dados (mantemos a estrutura de pastas, não os arquivos brutos/pesados)
+data/raw/*
+!data/raw/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+
+# Modelos e artefatos treinados
+*.pkl
+*.joblib
+models/
+
+# SO / IDE
+.DS_Store
+.vscode/
+.idea/
+
+# Variáveis de ambiente
+.env
