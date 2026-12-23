@@ -85,6 +85,12 @@ tech-challenge-fase3/
 └── .gitignore
 ```
 
+## Página de demonstração
+
+A pasta `site/` tem uma página estática (HTML, CSS e JavaScript, sem build) que apresenta o pipeline, o plano e as perguntas de negócio enquanto o projeto está em construção. Quando o modelo final estiver treinado, as métricas e os gráficos de `images/` podem entrar nela.
+
+Para publicar na Vercel, importe o repositório sem mudar nada: o `vercel.json` da raiz não instala nem builda nada e serve só a pasta `site/`. Para ver localmente: `python -m http.server -d site 8000`. O código em `src/` e os notebooks não dependem dessa pasta.
+
 ## Equipe
 
 | Nome | Papel |
